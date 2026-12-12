@@ -25,6 +25,7 @@ SHA-256: `2078c299ca59ffd356679d17950fb68e2159f656ca51a53a9f31d83d5cc6a923`
 Contents:
 
 - `START_HERE.md`, setup and a ten-minute walkthrough (also readable in this repository)
+- `THREAT_MODEL.md`, what Ledger guarantees and where the boundaries sit
 - `packages/`, the Ledger 0.9.3 wheel and the Ledger Workspace 0.2.0a4 wheel
 - `licenses/`, the license texts for both packages
 
