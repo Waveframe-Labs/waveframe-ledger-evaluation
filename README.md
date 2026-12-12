@@ -20,7 +20,7 @@ The package is a single ZIP, attached to the release on this repository:
 
 [Waveframe_Ledger_Workspace_0.2.0a3_Evaluation.zip](https://github.com/Waveframe-Labs/waveframe-ledger-evaluation/releases/download/v0.2.0a3/Waveframe_Ledger_Workspace_0.2.0a3_Evaluation.zip)
 
-SHA-256: `7e3b31867828fbd8e63a7f332e7fd21fffdee1af48303fed87a6bdf69766e36d`
+SHA-256: `ec2960a9f6de8dc69df8b6d3803221de667d268f3c58f0b5c249e00aab1bbecb`
 
 Contents:
 

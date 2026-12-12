@@ -56,10 +56,9 @@ python3 -m venv .venv
 ## Make a signing key
 
 The approver needs an Ed25519 key pair. Generate a disposable one for this
-evaluation:
+evaluation. Save this as `make_keys.py`:
 
-```sh
-.venv/bin/python - <<'PY'
+```python
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 from cryptography.hazmat.primitives import serialization
 key = Ed25519PrivateKey.generate()
@@ -71,8 +70,12 @@ open("approver-public.pem", "wb").write(key.public_key().public_bytes(
     serialization.Encoding.PEM,
     serialization.PublicFormat.SubjectPublicKeyInfo))
 print("keys written")
-PY
 ```
+
+Run it with the environment you just created:
+
+- Windows PowerShell: `.\.venv\Scripts\python.exe make_keys.py`
+- macOS or Linux: `.venv/bin/python make_keys.py`
 
 Keep the private key with the approver. The public key is what a verifier
 trusts, obtained independently of the export itself.
@@ -80,7 +83,8 @@ trusts, obtained independently of the export itself.
 ## Ten-minute walkthrough
 
 1. Start the authoring process with signing required:
-   `.venv/bin/waveframe-ledger-workspace --repository-policy --approval-signing-key approver-private.pem`
+   - Windows PowerShell: `.\.venv\Scripts\waveframe-ledger-workspace.exe --repository-policy --approval-signing-key approver-private.pem`
+   - macOS or Linux: `.venv/bin/waveframe-ledger-workspace --repository-policy --approval-signing-key approver-private.pem`
    Open the local address printed in the terminal.
 2. Review the prefilled policy. Check that it permits editing README.md and
    CHANGELOG.md. Confirm each permission, enter an approver name, and approve
@@ -90,7 +94,8 @@ trusts, obtained independently of the export itself.
    `src/unpublished.py` should block. These edits use a temporary repository.
 4. Stop the authoring process. Start a separate verify process that requires
    the expected approver:
-   `.venv/bin/waveframe-ledger-workspace --repository-policy --port 8766 --expected-approver-key approver-public.pem`
+   - Windows PowerShell: `.\.venv\Scripts\waveframe-ledger-workspace.exe --repository-policy --port 8766 --expected-approver-key approver-public.pem`
+   - macOS or Linux: `.venv/bin/waveframe-ledger-workspace --repository-policy --port 8766 --expected-approver-key approver-public.pem`
    Open **Verify export** and choose the file you downloaded. Check the
    source, version, recorded approver, verified receipt, and
    `signature_status: verified`.
