@@ -12,7 +12,7 @@ If a clause in the policy cannot be supported, approval blocks and the clause is
 
 For the policy language Ledger supports, the authority that gets issued has to match what a human reviewed and approved, clause by clause. Unsupported, conflicting, or approval-gated clauses block issuance instead of being carried along quietly.
 
-This was checked in Source Fidelity Challenge 01 (November 22, 2026): five fixed policy texts run against the released 0.9.3 build, five of five passed with no silent loss. The scope of that result is those five texts and this workflow. Ledger does not interpret arbitrary policy documents, and this package does not claim otherwise.
+This was checked in Source Fidelity Challenge 01 (November 22, 2026): five fixed policy texts run against the build released at that time, five of five passed with no silent loss. The scope of that result is those five texts and this workflow. Ledger does not interpret arbitrary policy documents, and this package does not claim otherwise.
 
 ## Download
 
@@ -20,7 +20,7 @@ The package is a single ZIP, attached to the release on this repository:
 
 [Waveframe_Ledger_Workspace_0.2.0a4_Evaluation.zip](https://github.com/Waveframe-Labs/waveframe-ledger-evaluation/releases/download/v0.2.0a4/Waveframe_Ledger_Workspace_0.2.0a4_Evaluation.zip)
 
-SHA-256: `ec2960a9f6de8dc69df8b6d3803221de667d268f3c58f0b5c249e00aab1bbecb`
+SHA-256: `2078c299ca59ffd356679d17950fb68e2159f656ca51a53a9f31d83d5cc6a923`
 
 Contents:
 
