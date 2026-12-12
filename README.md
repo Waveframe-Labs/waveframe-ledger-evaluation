@@ -26,6 +26,7 @@ Contents:
 
 - `START_HERE.md`, setup and a ten-minute walkthrough (also readable in this repository)
 - `THREAT_MODEL.md`, what Ledger guarantees and where the boundaries sit
+- `SIGNING_SPEC.md`, the exact signed statement bytes and verification procedure
 - `packages/`, the Ledger 0.9.3 wheel and the Ledger Workspace 0.2.0a4 wheel
 - `licenses/`, the license texts for both packages
 
