@@ -43,14 +43,14 @@ wheels are in this archive.
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install "./packages/governance_ledger-0.9.2-py3-none-any.whl" "./packages/waveframe_ledger_workspace-0.2.0a3-py3-none-any.whl[repository-policy]"
+.\.venv\Scripts\python.exe -m pip install "./packages/governance_ledger-0.9.3-py3-none-any.whl" "./packages/waveframe_ledger_workspace-0.2.0a4-py3-none-any.whl[repository-policy]"
 ```
 
 **macOS or Linux**
 
 ```sh
 python3 -m venv .venv
-.venv/bin/python -m pip install "./packages/governance_ledger-0.9.2-py3-none-any.whl" "./packages/waveframe_ledger_workspace-0.2.0a3-py3-none-any.whl[repository-policy]"
+.venv/bin/python -m pip install "./packages/governance_ledger-0.9.3-py3-none-any.whl" "./packages/waveframe_ledger_workspace-0.2.0a4-py3-none-any.whl[repository-policy]"
 ```
 
 ## Make a signing key

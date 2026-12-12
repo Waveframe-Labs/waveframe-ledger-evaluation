@@ -1,6 +1,6 @@
 # Waveframe Ledger: Evaluation Package
 
-This repository holds the public evaluation package for Ledger Workspace 0.2.0a3 and Ledger 0.9.2, from Waveframe Labs. It exists so practitioners can try the workflow on their own machine, with no access to Waveframe Labs' private repositories and no account of any kind.
+This repository holds the public evaluation package for Ledger Workspace 0.2.0a4 and Ledger 0.9.3, from Waveframe Labs. It exists so practitioners can try the workflow on their own machine, with no access to Waveframe Labs' private repositories and no account of any kind.
 
 ## What it does
 
@@ -12,20 +12,20 @@ If a clause in the policy cannot be supported, approval blocks and the clause is
 
 For the policy language Ledger supports, the authority that gets issued has to match what a human reviewed and approved, clause by clause. Unsupported, conflicting, or approval-gated clauses block issuance instead of being carried along quietly.
 
-This was checked in Source Fidelity Challenge 01 (November 22, 2026): five fixed policy texts run against the released 0.9.2 build, five of five passed with no silent loss. The scope of that result is those five texts and this workflow. Ledger does not interpret arbitrary policy documents, and this package does not claim otherwise.
+This was checked in Source Fidelity Challenge 01 (November 22, 2026): five fixed policy texts run against the released 0.9.3 build, five of five passed with no silent loss. The scope of that result is those five texts and this workflow. Ledger does not interpret arbitrary policy documents, and this package does not claim otherwise.
 
 ## Download
 
 The package is a single ZIP, attached to the release on this repository:
 
-[Waveframe_Ledger_Workspace_0.2.0a3_Evaluation.zip](https://github.com/Waveframe-Labs/waveframe-ledger-evaluation/releases/download/v0.2.0a3/Waveframe_Ledger_Workspace_0.2.0a3_Evaluation.zip)
+[Waveframe_Ledger_Workspace_0.2.0a4_Evaluation.zip](https://github.com/Waveframe-Labs/waveframe-ledger-evaluation/releases/download/v0.2.0a4/Waveframe_Ledger_Workspace_0.2.0a4_Evaluation.zip)
 
 SHA-256: `ec2960a9f6de8dc69df8b6d3803221de667d268f3c58f0b5c249e00aab1bbecb`
 
 Contents:
 
 - `START_HERE.md`, setup and a ten-minute walkthrough (also readable in this repository)
-- `packages/`, the Ledger 0.9.2 wheel and the Ledger Workspace 0.2.0a3 wheel
+- `packages/`, the Ledger 0.9.3 wheel and the Ledger Workspace 0.2.0a4 wheel
 - `licenses/`, the license texts for both packages
 
 ## Quick start
@@ -34,7 +34,7 @@ You need Python 3.11 or newer. Setup pulls Python dependencies from PyPI, the sa
 
 ```sh
 python3 -m venv .venv
-.venv/bin/python -m pip install "./packages/governance_ledger-0.9.2-py3-none-any.whl" "./packages/waveframe_ledger_workspace-0.2.0a3-py3-none-any.whl[repository-policy]"
+.venv/bin/python -m pip install "./packages/governance_ledger-0.9.3-py3-none-any.whl" "./packages/waveframe_ledger_workspace-0.2.0a4-py3-none-any.whl[repository-policy]"
 .venv/bin/waveframe-ledger-workspace --repository-policy
 ```
 
