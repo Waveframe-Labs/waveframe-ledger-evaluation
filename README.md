@@ -1,6 +1,6 @@
 # Waveframe Ledger: Evaluation Package
 
-This repository holds the public evaluation package for Ledger Workspace 0.2.0a4 and Ledger 0.9.3, from Waveframe Labs. It exists so practitioners can try the workflow on their own machine, with no access to Waveframe Labs' private repositories and no account of any kind.
+This repository holds the public evaluation package for Ledger Workspace 0.2.0a5 and Ledger 0.9.4, from Waveframe Labs. It exists so practitioners can try the workflow on their own machine, with no access to Waveframe Labs' private repositories and no account of any kind.
 
 ## What it does
 
@@ -18,16 +18,16 @@ This was checked in Source Fidelity Challenge 01 (November 22, 2026): five fixed
 
 The package is a single ZIP, attached to the release on this repository:
 
-[Waveframe_Ledger_Workspace_0.2.0a4_Evaluation.zip](https://github.com/Waveframe-Labs/waveframe-ledger-evaluation/releases/download/v0.2.0a4/Waveframe_Ledger_Workspace_0.2.0a4_Evaluation.zip)
+[Waveframe_Ledger_Workspace_0.2.0a5_Evaluation.zip](https://github.com/Waveframe-Labs/waveframe-ledger-evaluation/releases/download/v0.2.0a5/Waveframe_Ledger_Workspace_0.2.0a5_Evaluation.zip)
 
-SHA-256: `2078c299ca59ffd356679d17950fb68e2159f656ca51a53a9f31d83d5cc6a923`
+SHA-256: `45dff627167504c18ce47b59a574cf801d23171704a00f61b62df6e327c72f10`
 
 Contents:
 
 - `START_HERE.md`, setup and a ten-minute walkthrough (also readable in this repository)
 - `THREAT_MODEL.md`, what Ledger guarantees and where the boundaries sit
 - `SIGNING_SPEC.md`, the exact signed statement bytes and verification procedure
-- `packages/`, the Ledger 0.9.3 wheel and the Ledger Workspace 0.2.0a4 wheel
+- `packages/`, the Ledger 0.9.4 wheel and the Ledger Workspace 0.2.0a5 wheel
 - `licenses/`, the license texts for both packages
 
 ## Quick start
@@ -36,7 +36,7 @@ You need Python 3.11 or newer. Setup pulls Python dependencies from PyPI, the sa
 
 ```sh
 python3 -m venv .venv
-.venv/bin/python -m pip install "./packages/governance_ledger-0.9.3-py3-none-any.whl" "./packages/waveframe_ledger_workspace-0.2.0a4-py3-none-any.whl[repository-policy]"
+.venv/bin/python -m pip install "./packages/governance_ledger-0.9.4-py3-none-any.whl" "./packages/waveframe_ledger_workspace-0.2.0a5-py3-none-any.whl[repository-policy]"
 .venv/bin/waveframe-ledger-workspace --repository-policy
 ```
 
