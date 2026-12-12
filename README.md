@@ -1,10 +1,10 @@
 # Waveframe Ledger: Evaluation Package
 
-This repository holds the public evaluation package for Ledger Workspace 0.2.0a2 and Ledger 0.9.2, from Waveframe Labs. It exists so practitioners can try the workflow on their own machine, with no access to Waveframe Labs' private repositories and no account of any kind.
+This repository holds the public evaluation package for Ledger Workspace 0.2.0a3 and Ledger 0.9.2, from Waveframe Labs. It exists so practitioners can try the workflow on their own machine, with no access to Waveframe Labs' private repositories and no account of any kind.
 
 ## What it does
 
-Ledger Workspace shows which files a coding agent may edit under a short written policy. You review the exact source text beside the permissions it would grant, confirm each permission, approve the revision you reviewed, and export a bundle with a receipt that another person can verify in a separate process.
+Ledger Workspace shows which files a coding agent may edit under a short written policy. You review the exact source text beside the permissions it would grant, confirm each permission, approve the revision you reviewed, and export a bundle with a receipt that another person can verify in a separate process. The approver can sign the approval with an Ed25519 key, and the verifier can require that signature against an independently trusted public key. The signature authenticates the approver and protects the recorded time from edits. It does not independently prove when approval happened, and the tool does not claim otherwise.
 
 If a clause in the policy cannot be supported, approval blocks and the clause is named, with the reason. Nothing is silently dropped, and nothing is issued on the strength of a clause the reviewer never saw resolved.
 
@@ -18,14 +18,14 @@ This was checked in Source Fidelity Challenge 01 (November 22, 2026): five fixed
 
 The package is a single ZIP, attached to the release on this repository:
 
-[Waveframe_Ledger_Workspace_0.2.0a2_Evaluation.zip](https://github.com/Waveframe-Labs/waveframe-ledger-evaluation/releases/download/v0.2.0a2/Waveframe_Ledger_Workspace_0.2.0a2_Evaluation.zip)
+[Waveframe_Ledger_Workspace_0.2.0a3_Evaluation.zip](https://github.com/Waveframe-Labs/waveframe-ledger-evaluation/releases/download/v0.2.0a3/Waveframe_Ledger_Workspace_0.2.0a3_Evaluation.zip)
 
-SHA-256: `32f72e1d80d5fbbd84aab60cac1101a8d12f8037bbff3d0680a9480b9e95f35c`
+SHA-256: `7e3b31867828fbd8e63a7f332e7fd21fffdee1af48303fed87a6bdf69766e36d`
 
 Contents:
 
-- `START_HERE.md`, setup and a five-minute walkthrough (also readable in this repository)
-- `packages/`, the Ledger 0.9.2 wheel and the Ledger Workspace 0.2.0a2 wheel
+- `START_HERE.md`, setup and a ten-minute walkthrough (also readable in this repository)
+- `packages/`, the Ledger 0.9.2 wheel and the Ledger Workspace 0.2.0a3 wheel
 - `licenses/`, the license texts for both packages
 
 ## Quick start
@@ -34,11 +34,11 @@ You need Python 3.11 or newer. Setup pulls Python dependencies from PyPI, the sa
 
 ```sh
 python3 -m venv .venv
-.venv/bin/python -m pip install "./packages/governance_ledger-0.9.2-py3-none-any.whl" "./packages/waveframe_ledger_workspace-0.2.0a2-py3-none-any.whl[repository-policy]"
+.venv/bin/python -m pip install "./packages/governance_ledger-0.9.2-py3-none-any.whl" "./packages/waveframe_ledger_workspace-0.2.0a3-py3-none-any.whl[repository-policy]"
 .venv/bin/waveframe-ledger-workspace --repository-policy
 ```
 
-Windows PowerShell equivalents are in `START_HERE.md`, along with the walkthrough steps and what you should see at each one. Steps 5 and 6 are the interesting ones: an approval requirement the system cannot enforce on its own, and a policy that contradicts itself. Both should block, and both should say why.
+Windows PowerShell equivalents are in `START_HERE.md`, along with key generation and the walkthrough steps. Step 5 is the new one: tamper with the signature, then strip it, and watch verification reject both while still reporting package consistency as a separate fact. Steps 6 and 7 are the original pair: an approval requirement the system cannot enforce on its own, and a policy that contradicts itself. Both should block, and both should say why.
 
 ## Feedback
 
