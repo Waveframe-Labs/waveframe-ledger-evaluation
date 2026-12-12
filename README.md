@@ -38,6 +38,8 @@ python3 -m venv .venv
 .venv/bin/waveframe-ledger-workspace --repository-policy
 ```
 
+That starts unsigned authoring for a first look. The signed flow (key generation, signing-required authoring, expected-approver verification, tamper test) is the walkthrough in `START_HERE.md`.
+
 Windows PowerShell equivalents are in `START_HERE.md`, along with key generation and the walkthrough steps. Step 5 is the new one: tamper with the signature, then strip it, and watch verification reject both while still reporting package consistency as a separate fact. Steps 6 and 7 are the original pair: an approval requirement the system cannot enforce on its own, and a policy that contradicts itself. Both should block, and both should say why.
 
 ## Feedback

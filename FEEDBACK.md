@@ -1,6 +1,6 @@
 # Feedback questions
 
-If you ran the evaluation package, these five answers are what actually help. Short is fine. Honest is the point.
+If you ran the evaluation package, these six answers are what actually help. Short is fine. Honest is the point.
 
 1. Did it install and start cleanly? If not, where did it break?
 2. On the review screen, could you tell from the source text what would be allowed and what would be blocked? Where did it confuse you?
